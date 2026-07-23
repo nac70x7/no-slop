@@ -1,0 +1,17 @@
+{
+  "name": "nac70x7",
+  "description": "70x7 open-core Claude Code plugins: free tools, honest defaults.",
+  "owner": {
+    "name": "70x7",
+    "url": "https://github.com/nac70x7"
+  },
+  "plugins": [
+    {
+      "name": "no-slop",
+      "source": "./",
+      "description": "Deterministic anti-slop linter for AI-written prose.",
+      "category": "writing",
+      "keywords": ["writing", "prose", "linter", "anti-slop", "editing"]
+    }
+  ]
+}

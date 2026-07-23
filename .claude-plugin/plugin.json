@@ -1,0 +1,14 @@
+{
+  "name": "no-slop",
+  "displayName": "No-Slop Writing Kit",
+  "version": "0.1.0",
+  "description": "Deterministic anti-slop linter for AI-written prose. Flags the emdashes, filler phrases, AI verbs, fake enthusiasm, dramatic headings, and hallucinated citations that mark machine text. Report-only, stdlib-only, off-API.",
+  "author": {
+    "name": "70x7",
+    "url": "https://github.com/nac70x7"
+  },
+  "homepage": "https://github.com/nac70x7/no-slop",
+  "repository": "https://github.com/nac70x7/no-slop",
+  "license": "AGPL-3.0-only",
+  "keywords": ["writing", "prose", "linter", "anti-slop", "ai-writing", "editing", "quality"]
+}
